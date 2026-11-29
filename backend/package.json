@@ -4,9 +4,9 @@
   "description": "Backend API for GlobeTrotter Travel Planner",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "node init && ts-node-dev --respawn --transpile-only src/index.ts",
-    "build": "node init && tsc",
-    "start": "node init && node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
     "prisma:generate": "prisma generate",
     "prisma:push": "prisma db push",
     "prisma:studio": "prisma studio"
